@@ -38,6 +38,8 @@ Diabetes-Prediction/
 ├── README.md
 │
 └── results/
-    ├── correlation_matrix.png
-    └── confusion_matrix.png
+    ├── Correlation_Matrix.png
+    └── Confusion_Matrix.png
+    └── Boxplot_After_Outlier_Treatment.png
+    └── Feature_Distributions.png
 ```
