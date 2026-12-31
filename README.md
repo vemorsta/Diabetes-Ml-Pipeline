@@ -32,7 +32,7 @@ Hyperparameter tuning is performed using GridSearchCV with Cross-Validation. Mod
 ## Project Structure
 
 ```text
-Diabetes-Prediction/
+Diabetes-Ml_Pipeline/
 │
 ├── Diabetes_ML_Pipeline.ipynb
 ├── README.md
